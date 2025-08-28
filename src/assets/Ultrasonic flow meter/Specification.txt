@@ -1,0 +1,21 @@
+Specification
+
+Type: Dual-channel ultrasonic water meter
+
+Nominal Diameter: DN50–300 mm
+
+Accuracy: ±2% / ±3%
+
+Medium: water (0.1–50 °C)
+
+Pressure Rating: ≤1.6 MPa
+
+Communication: M-Bus, wireless
+
+Display: 8-bit LCD (flow rate, total volume, direction)
+
+Power Supply: Built-in lithium battery (up to 10 years life)
+
+Ingress Protection: IP68
+
+Material: Cast iron body

@@ -1,0 +1,12 @@
+Applications
+
+
+Groundwater Monitoring: Long-term observation of aquifer levels for environmental studies and compliance with CGWA or local regulatory requirements.
+
+Irrigation Wells: Monitoring drawdown and recharge rates for agricultural water management.
+
+Reservoirs & Tanks: Continuous level monitoring for water supply control.
+
+Hydrogeological Studies: Accurate depth data for borehole analysis.
+
+Industrial Water Management: Integration with DWLR for factory water usage reporting.
